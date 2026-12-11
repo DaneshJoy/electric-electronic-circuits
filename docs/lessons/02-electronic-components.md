@@ -90,6 +90,13 @@ aside: false
   <figcaption>نماد دیود؛ مثلث جهت جریان مستقیم (از آند به کاتد) را نشان می‌دهد و خط عمودی کاتد است.</figcaption>
 </figure>
 
+دیودهای واقعی در بسته‌بندی‌های گوناگون عرضه می‌شوند؛ نوار یا حلقه‌ی رنگ روشن روی بدنه‌ی دیودهای محوری، کاتد را نشان می‌دهد:
+
+<figure class="lesson-figure fig-xl">
+  <img src="./img/02/diode-types.jpg" alt="انواع رایج دیود: یکسوساز 1N4007، دیود زنر و LED" loading="lazy" width="1680" height="470">
+  <figcaption>انواع رایج دیود (از چپ: یکسوساز 1N4007، دیود زنر ۱ وات، LED).</figcaption>
+</figure>
+
 ### ۲.۲. بایاس مستقیم و معکوس
 
 <figure class="lesson-figure fig-lg">
@@ -358,6 +365,13 @@ BJT مخفف Bipolar Junction Transistor است. این قطعه سه پایه �
 - **Base (B):** بیس
 - **Collector (C):** کلکتور
 - **Emitter (E):** امیتر
+
+ترانزیستورها بسته به توان و کاربرد، در بسته‌بندی‌های متفاوتی ساخته می‌شوند:
+
+<figure class="lesson-figure fig-xl">
+  <img src="./img/02/transistor-types.jpg" alt="بسته‌بندی‌های رایج ترانزیستور: TO-92، TO-220 و TO-3" loading="lazy" width="1680" height="470">
+  <figcaption>بسته‌بندی‌های رایج ترانزیستور (از چپ: TO-92 مانند BC546، TO-220 مانند 2SC4793، TO-3 مانند 2N3055).</figcaption>
+</figure>
 
 دو نوع اصلی BJT عبارت‌اند از NPN و PNP. برای سادگی، در مثال‌های این جلسه از NPN استفاده می‌کنیم.
 
