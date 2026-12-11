@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" font-family="system-ui, 'Segoe UI', sans-serif">
+  <g fill="none" stroke="#3a3a3a" stroke-width="5" stroke-linecap="round">
+    <path d="M280 52 V80"/>
+    <path d="M280 136 V172"/>
+    <path d="M280 202 V250"/>
+    <path d="M280 342 V366"/>
+    <path d="M240 296 H184"/>
+    <path d="M120 296 H70"/>
+    <path d="M240 278 L280 258 V250"/>
+    <path d="M240 314 L280 334 V342"/>
+    <path d="M298 170 L318 150"/>
+    <path d="M310 178 L330 158"/>
+  </g>
+  <rect x="264" y="80" width="32" height="56" rx="4" fill="#fff" stroke="#3a3a3a" stroke-width="5"/>
+  <rect x="120" y="280" width="64" height="32" rx="4" fill="#fff" stroke="#3a3a3a" stroke-width="5"/>
+  <polygon points="264,172 296,172 280,198" fill="#fff" stroke="#3a3a3a" stroke-width="5" stroke-linejoin="round"/>
+  <line x1="264" y1="202" x2="296" y2="202" stroke="#3a3a3a" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="280" cy="296" r="46" fill="none" stroke="#3a3a3a" stroke-width="5"/>
+  <line x1="240" y1="272" x2="240" y2="320" stroke="#3a3a3a" stroke-width="7" stroke-linecap="round"/>
+  <polygon points="280,338 262,332 270,318" fill="#3a3a3a"/>
+  <g stroke="#3a3a3a" stroke-width="5" stroke-linecap="round">
+    <line x1="266" y1="366" x2="294" y2="366"/>
+    <line x1="270" y1="374" x2="290" y2="374"/>
+    <line x1="274" y1="382" x2="286" y2="382"/>
+  </g>
+  <polygon points="322,146 308,150 316,160" fill="#3a3a3a"/>
+  <polygon points="334,154 320,158 328,168" fill="#3a3a3a"/>
+  <g fill="#1f1f1f" font-size="22">
+    <text x="280" y="40" text-anchor="middle">+5V</text>
+    <text x="312" y="118">R_C</text>
+    <text x="312" y="196">LED</text>
+    <text x="336" y="302">Q1</text>
+    <text x="152" y="272" text-anchor="middle">R_B</text>
+    <text x="26" y="290">V_in</text>
+  </g>
+</svg>

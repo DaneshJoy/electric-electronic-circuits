@@ -1,0 +1,193 @@
+/* Markdown lesson presentation for electric-electronic-circuits.
+   Content rules are scoped under .circuits-lesson (frontmatter pageClass).
+   .lesson-figure / .mermaid-* are rendered inside .vp-doc, so the page scope
+   keeps them local too. */
+
+.circuits-lesson .vp-doc {
+  font-size: 1.05rem;
+  line-height: 1.95;
+}
+
+.circuits-lesson .vp-doc h1 {
+  font-size: clamp(1.45rem, 2.4vw, 1.9rem);
+  line-height: 1.45;
+  padding-block-end: 0.6rem;
+  border-block-end: 1px solid var(--vp-c-divider);
+}
+
+.circuits-lesson .vp-doc h2 {
+  margin-block-start: 2.4rem;
+  padding-inline-start: 0.75rem;
+  border-inline-start: 0.25rem solid var(--vp-c-brand-1);
+}
+
+.circuits-lesson .vp-doc h3 {
+  margin-block-start: 1.6rem;
+}
+
+.circuits-lesson .vp-doc blockquote {
+  background: var(--vp-c-bg-soft);
+  border-inline-start: 0.25rem solid var(--vp-c-brand-1);
+  border-radius: 0.5rem;
+  padding: 0.25rem 1rem;
+}
+
+.circuits-lesson .vp-doc blockquote p {
+  color: var(--vp-c-text-1);
+}
+
+/* Figures sit on a white paper panel so dark-theme pages keep black-stroke
+   schematics and photos readable. */
+.circuits-lesson .vp-doc .lesson-figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 1.5rem auto;
+  text-align: center;
+}
+
+.circuits-lesson .vp-doc .lesson-figure img {
+  display: block;
+  inline-size: auto;
+  max-inline-size: 100%;
+  block-size: auto;
+  padding: 0.7rem;
+  background: #fff;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 0.9rem;
+  box-shadow: var(--vp-shadow-1);
+}
+
+.circuits-lesson .vp-doc .lesson-figure svg.schematic {
+  display: block;
+  inline-size: min(100%, 30rem);
+  block-size: auto;
+  padding: 0.7rem;
+  background: #fff;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 0.9rem;
+  box-shadow: var(--vp-shadow-1);
+}
+
+/* Labels inside inline schematics sit in an RTL page; plaintext lets each
+   label take its own base direction so "1 kΩ" and Persian titles both hold. */
+.circuits-lesson .vp-doc .lesson-figure svg.schematic text {
+  unicode-bidi: plaintext;
+}
+
+/* Mermaid renders labels in an LTR subtree; plaintext keeps each line's
+   Persian or Latin reading order intact. */
+.circuits-lesson .vp-doc .mermaid-svg .nodeLabel,
+.circuits-lesson .vp-doc .mermaid-svg .nodeLabel p {
+  unicode-bidi: plaintext;
+}
+
+.circuits-lesson .vp-doc .fig-sm img,
+.circuits-lesson .vp-doc .fig-sm svg.schematic { inline-size: min(100%, 15rem); }
+.circuits-lesson .vp-doc .fig-md img,
+.circuits-lesson .vp-doc .fig-md svg.schematic { inline-size: min(100%, 22rem); }
+.circuits-lesson .vp-doc .fig-lg img,
+.circuits-lesson .vp-doc .fig-lg svg.schematic { inline-size: min(100%, 30rem); }
+.circuits-lesson .vp-doc .fig-xl img,
+.circuits-lesson .vp-doc .fig-xl svg.schematic { inline-size: min(100%, 38rem); }
+
+.circuits-lesson .vp-doc .lesson-figure figcaption {
+  max-inline-size: 42rem;
+  color: var(--vp-c-text-2);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+/* Four-band resistor drawn with divisions of the figure width, not fixed px. */
+.circuits-lesson .vp-doc .resistor-bands {
+  display: flex;
+  direction: ltr;
+  justify-content: center;
+  inline-size: min(100%, 24rem);
+  margin: 1.25rem auto;
+  border-radius: 999px;
+  overflow: hidden;
+  box-shadow: var(--vp-shadow-1);
+}
+
+.circuits-lesson .vp-doc .resistor-bands span {
+  block-size: 4.25rem;
+  border-inline-end: 1px solid rgb(0 0 0 / 8%);
+}
+
+.circuits-lesson .vp-doc .resistor-bands span:last-child {
+  border-inline-end: 0;
+}
+
+.circuits-lesson .vp-doc .resistor-bands .lead {
+  flex: 0 0 18%;
+  background: #d7b98e;
+}
+
+.circuits-lesson .vp-doc .resistor-bands .band {
+  flex: 1 1 0;
+}
+
+.circuits-lesson .vp-doc details {
+  margin: 1rem 0;
+  padding: 0.75rem 1rem;
+  background: var(--vp-c-bg-soft);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 0.75rem;
+}
+
+.circuits-lesson .vp-doc summary {
+  color: var(--vp-c-brand-1);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.circuits-lesson .vp-doc .mermaid-block {
+  margin: 1.5rem 0;
+  padding: 1rem;
+  background: var(--vp-c-bg-elv);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 0.9rem;
+  overflow-x: auto;
+}
+
+.circuits-lesson .vp-doc .mermaid-svg svg {
+  display: block;
+  max-inline-size: 100%;
+  block-size: auto;
+  margin-inline: auto;
+}
+
+.circuits-lesson .vp-doc .mermaid-fallback {
+  font-size: 0.85rem;
+}
+
+.circuits-lesson .vp-doc .mermaid-error {
+  color: var(--vp-c-danger-1);
+  font-size: 0.9rem;
+}
+
+.circuits-lesson .vp-doc .mermaid-block figcaption {
+  margin-block-start: 0.5rem;
+  color: var(--vp-c-text-2);
+  font-size: 0.88rem;
+  text-align: center;
+}
+
+@media (max-width: 720px) {
+  .circuits-lesson .vp-doc {
+    font-size: 1rem;
+  }
+
+  .circuits-lesson .vp-doc .resistor-bands span {
+    block-size: 3.5rem;
+  }
+}
+
+@media print {
+  .circuits-lesson .vp-doc .mermaid-block,
+  .circuits-lesson .vp-doc .lesson-figure {
+    break-inside: avoid;
+  }
+}

@@ -37,7 +37,7 @@ Base Path: `/courses/electric-electronic-circuits/` — مرکز: `shahed`
 
 ## وضعیت
 
-Scaffold. `course.json` با `status: "published"` و `lessons: []`. صفحهٔ فرود موقت (Stage 1a) در ریشهٔ مخزن است؛ محتوا، Build و Theme در Stage 1/2.
+سه جلسه با Markdown و Build (VitePress) در `docs/lessons/`: قانون اهم و مقاومت‌ها، قطعات الکترونیکی و ترانزیستور تا گیت‌های منطقی. تصاویر محلی، KaTeX و Mermaid فعال است و Theme با `spr` هم‌راستاست. صفحهٔ فرود flat-paper فعلاً در ریشهٔ مخزن است؛ در Stage 2 با خروجی Build جایگزین می‌شود.
 
 ## Prototype صفحه دوره
 

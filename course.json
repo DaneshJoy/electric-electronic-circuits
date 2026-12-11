@@ -6,17 +6,59 @@
     "en": "Electric and Electronic Circuits"
   },
   "summary": {
-    "fa": "خلاصه دوره — تکمیل شود",
-    "en": "Course summary — to be completed"
+    "fa": "از قانون اهم و مقاومت‌ها تا دیود، ترانزیستور و گیت‌های منطقی CMOS؛ سه جلسهٔ آغازین با مثال‌های حل‌شده و شکل‌های شماتیک.",
+    "en": "From Ohm's law and resistors to diodes, transistors, and CMOS logic gates: the first three sessions with worked examples and schematics."
   },
   "centers": [
     "shahed"
   ],
   "status": "published",
   "defaultLocale": "fa",
-  "lessons": [],
+  "lessons": [
+    {
+      "id": "01-ohms-law-resistors",
+      "title": {
+        "fa": "قانون اهم و مدارهای مقاومتی",
+        "en": "Ohm's Law and Resistive Circuits"
+      },
+      "summary": {
+        "fa": "ولتاژ، جریان، مقاومت و توان؛ منابع ولتاژ و جریان؛ مقاومت‌های پایه‌دار، SMD، متغیر، ترمیستور و LDR و خواندن کد رنگی.",
+        "en": "Voltage, current, resistance, and power; voltage and current sources; through-hole, SMD, variable, thermistor, and LDR resistors and color codes."
+      },
+      "file": "lessons/01-ohms-law-resistors.md",
+      "format": "markdown"
+    },
+    {
+      "id": "02-electronic-components",
+      "title": {
+        "fa": "آشنایی مقدماتی با قطعات الکترونیکی",
+        "en": "Introduction to Electronic Components"
+      },
+      "summary": {
+        "fa": "نیمه‌هادی و پیوند PN، دیود و LED، طراحی مقاومت LED، ترانزیستور BJT و MOSFET به‌عنوان کلید الکترونیکی.",
+        "en": "Semiconductors and the PN junction, diodes and LEDs, LED resistor design, and BJT/MOSFET transistors as electronic switches."
+      },
+      "file": "lessons/02-electronic-components.md",
+      "format": "markdown"
+    },
+    {
+      "id": "03-transistors-to-logic-gates",
+      "title": {
+        "fa": "از ترانزیستور تا گیت‌های منطقی",
+        "en": "From Transistors to Logic Gates"
+      },
+      "summary": {
+        "fa": "ساخت NOT، NAND و NOR با ترانزیستور و CMOS؛ حاشیهٔ نویز، توان پویا، گیت‌های عمومی و مسیر تا جمع‌کننده و حافظه.",
+        "en": "Building NOT, NAND, and NOR with transistors and CMOS; noise margin, dynamic power, universal gates, and the path to adders and memory."
+      },
+      "file": "lessons/03-transistors-to-logic-gates.md",
+      "format": "markdown"
+    }
+  ],
   "tags": [
     "مدار الکتریکی",
-    "الکترونیک"
+    "الکترونیک",
+    "ترانزیستور",
+    "گیت منطقی"
   ]
 }
