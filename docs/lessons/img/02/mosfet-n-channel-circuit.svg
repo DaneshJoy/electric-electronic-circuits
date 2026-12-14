@@ -1,18 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 460" font-family="system-ui, 'Segoe UI', sans-serif">
   <g fill="none" stroke="#3a3a3a" stroke-width="5" stroke-linecap="round">
     <path d="M300 52 V84"/>
-    <path d="M300 136 V190"/>
-    <path d="M300 190 L286 204 V216"/>
-    <path d="M286 276 L300 290 V320"/>
-    <path d="M300 320 V352"/>
-    <path d="M268 220 V272"/>
-    <path d="M268 246 H216"/>
+    <path d="M300 136 V213"/>
+    <path d="M282 213 H300"/>
+    <path d="M282 279 H300"/>
+    <path d="M300 279 V352"/>
+    <path d="M300 246 V279"/>
+    <path d="M254 200 V292"/>
+    <path d="M282 200 V226"/>
+    <path d="M282 233 V259"/>
+    <path d="M282 266 V292"/>
+    <path d="M216 246 H254"/>
     <path d="M152 246 H110"/>
     <path d="M216 246 V292"/>
     <path d="M216 340 V358"/>
   </g>
+  <polygon points="282,246 300,234 300,258" fill="#3a3a3a"/>
   <rect x="262" y="84" width="76" height="52" rx="6" fill="#fff" stroke="#3a3a3a" stroke-width="5"/>
-  <line x1="286" y1="216" x2="286" y2="276" stroke="#3a3a3a" stroke-width="7" stroke-linecap="round"/>
   <rect x="152" y="230" width="56" height="32" rx="4" fill="#fff" stroke="#3a3a3a" stroke-width="5"/>
   <rect x="200" y="292" width="32" height="48" rx="4" fill="#fff" stroke="#3a3a3a" stroke-width="5"/>
   <circle cx="216" cy="246" r="5" fill="#3a3a3a"/>
