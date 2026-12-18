@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" role="img" aria-label="مدل سوییچی اینورتر CMOS با کلید PMOS در بالا، کلید NMOS در پایین و خازن بار C">
+  <g fill="none" stroke="#3a3a3a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- VDD rail and wire to S_P -->
+    <path d="M132 36 H188"/>
+    <path d="M160 36 V76"/>
+    <!-- S_P lever (open) -->
+    <path d="M160 140 L186 92"/>
+    <!-- Node Y wire between switches and branch to capacitor -->
+    <path d="M160 140 V216"/>
+    <path d="M160 178 H280"/>
+    <!-- S_N lever (open) -->
+    <path d="M160 280 L186 232"/>
+    <!-- Wire from S_N to ground rail -->
+    <path d="M160 280 V350"/>
+    <!-- Capacitor -->
+    <path d="M280 178 V218"/>
+    <path d="M248 218 H312"/>
+    <path d="M248 236 H312"/>
+    <path d="M280 236 V350"/>
+    <!-- Ground rail and symbol -->
+    <path d="M160 350 H280"/>
+    <path d="M220 350 V360"/>
+    <path d="M194 360 H246"/>
+    <path d="M205 371 H235"/>
+    <path d="M214 382 H226"/>
+  </g>
+  <g fill="#fff" stroke="#3a3a3a" stroke-width="4">
+    <circle cx="160" cy="76" r="5"/>
+    <circle cx="160" cy="140" r="5"/>
+    <circle cx="160" cy="216" r="5"/>
+    <circle cx="160" cy="280" r="5"/>
+  </g>
+  <circle cx="160" cy="178" r="5.5" fill="#3a3a3a"/>
+  <g fill="#1f1f1f" font-size="24" direction="ltr">
+    <text x="160" y="22" text-anchor="middle">V<tspan dy="5" font-size="15">DD</tspan></text>
+    <text x="132" y="98" text-anchor="end">S<tspan dy="5" font-size="15">P</tspan></text>
+    <text x="132" y="122" text-anchor="end" font-size="19" fill="#555">PMOS</text>
+    <text x="132" y="238" text-anchor="end">S<tspan dy="5" font-size="15">N</tspan></text>
+    <text x="132" y="262" text-anchor="end" font-size="19" fill="#555">NMOS</text>
+    <text x="220" y="164" text-anchor="middle">Y</text>
+    <text x="326" y="236">C</text>
+    <text x="220" y="408" text-anchor="middle" font-size="20">GND</text>
+  </g>
+</svg>
