@@ -171,7 +171,7 @@
        sodipodi:nodetypes="cccc" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       d="M 60,175 L 60,130 L 190,130"
+       d="M 60,175 L 60,130 L 154,130 A 6,6 0 0 1 166,130 L 190,130"
        id="path3217"
        sodipodi:nodetypes="ccc" />
     <path
@@ -190,7 +190,7 @@
        id="path3223" />
     <path
        style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       d="M 115,205 L 115,175 L 215,175 L 215,205 L 195,205"
+       d="M 115,205 L 115,175 L 154,175 A 6,6 0 0 1 166,175 L 215,175 L 215,205 L 195,205"
        id="path3225"
        sodipodi:nodetypes="ccccc" />
     <path
@@ -396,5 +396,10 @@
          id="tspan2558"
          x="177.48438"
          y="115">T2</tspan></text>
+    <g id="junctions" fill="#000000">
+      <circle cx="160" cy="105" r="3.2" />
+      <circle cx="60" cy="175" r="3.2" />
+      <circle cx="215" cy="175" r="3.2" />
+    </g>
   </g>
 </svg>
